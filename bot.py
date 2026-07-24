@@ -13,7 +13,6 @@ intents.message_content = True
 bot = commands.Bot(command_prefix='?', description=description, intents=intents)
 
 
-
 @bot.command()
 async def joined(ctx, member: discord.Member):
     """Says when a member joined."""
@@ -33,6 +32,5 @@ async def oi(ctx, nome: str):
 async def limpar(ctx, quantidade: int):
     await ctx.channel.purge(limit=quantidade + 1)
     await ctx.send(f"{quantidade} mensagens apagadas!", delete_after=5)
-
 
 bot.run("")
